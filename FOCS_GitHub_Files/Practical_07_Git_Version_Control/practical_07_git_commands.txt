@@ -1,0 +1,10 @@
+git --version
+git config --global user.name "Harkaran Singh"
+git config --global user.email "your-email@example.com"
+git init
+git status
+# Create or add project files
+git add filename
+git add .
+git commit -m "Initial commit"
+git log --oneline

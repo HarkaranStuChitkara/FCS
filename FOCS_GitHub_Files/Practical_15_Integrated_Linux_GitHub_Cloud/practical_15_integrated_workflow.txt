@@ -1,0 +1,22 @@
+# Create a project and initialise Git
+mkdir FOCS_Project
+cd FOCS_Project
+pwd
+touch README.txt
+echo "FOCS integrated practical project" > README.txt
+git init
+git status
+git add .
+git commit -m "Initial project setup"
+git branch -M main
+
+# Create an empty GitHub repository, then connect it:
+git remote add origin https://github.com/USERNAME/REPOSITORY.git
+git remote -v
+git push -u origin main
+
+# Cloud extension:
+# Deploy or copy the project to an instructor-approved cloud VM.
+# Connect using the approved SSH/browser console and verify with:
+whoami
+uname -a

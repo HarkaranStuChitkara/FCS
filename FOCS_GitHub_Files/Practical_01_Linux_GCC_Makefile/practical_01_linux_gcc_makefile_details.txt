@@ -1,0 +1,17 @@
+PRACTICAL 1 - LINUX, GCC, MAKEFILE AND TIMESTAMPS
+
+Commands:
+gcc --version
+sudo apt update
+sudo apt install build-essential
+gcc hello.c -o hello
+./hello
+make
+./calculator
+stat main.c
+touch -a main.c
+touch -m main.c
+stat main.c
+make clean
+
+Note: Makefile recipe lines must begin with a TAB character.

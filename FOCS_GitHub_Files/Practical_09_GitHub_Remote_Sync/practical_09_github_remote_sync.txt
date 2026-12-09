@@ -1,0 +1,13 @@
+# Create an empty repository on GitHub first, then use its URL below.
+git --version
+git init
+git branch -M main
+git remote add origin https://github.com/USERNAME/REPOSITORY.git
+git remote -v
+git add .
+git commit -m "Add project files"
+git push -u origin main
+git pull origin main
+
+Replace USERNAME and REPOSITORY with your actual GitHub details.
+Do not place passwords or personal access tokens in this file.

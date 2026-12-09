@@ -1,0 +1,16 @@
+# Run from your home directory
+mkdir -p FOCS_Program3
+cd FOCS_Program3
+pwd
+cd ~
+pwd
+cd FOCS_Program3
+mkdir Demo
+cd Demo
+pwd
+cd ..
+pwd
+mkdir -p College/FOCS/Work
+ls -R
+rmdir Demo
+ls

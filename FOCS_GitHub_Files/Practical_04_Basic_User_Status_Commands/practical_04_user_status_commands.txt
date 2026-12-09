@@ -1,0 +1,13 @@
+whoami
+who
+id
+uname -a
+hostname
+tty
+uptime
+free -h
+date
+cal
+man ls
+history
+clear

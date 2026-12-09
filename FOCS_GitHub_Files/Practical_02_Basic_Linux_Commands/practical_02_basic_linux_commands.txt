@@ -1,0 +1,17 @@
+# Run from your home directory
+mkdir -p FOCS_Program2
+cd FOCS_Program2
+ls
+ls -l
+ls -a
+mkdir Practice
+touch notes.txt newfile.txt
+echo "This is a sample file for FOCS Practical." > notes.txt
+cat notes.txt
+cp notes.txt backup.txt
+ls
+mv backup.txt old_backup.txt
+ls
+rm old_backup.txt
+rmdir Practice
+ls
