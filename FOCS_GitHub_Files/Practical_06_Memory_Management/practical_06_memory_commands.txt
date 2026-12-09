@@ -1,9 +1,0 @@
-free -h
-vmstat
-vmstat 2 5
-gcc memory.c -o memory
-./memory
-
-Optional observation:
-# sbrk(0) can display the current program break; sbrk() is a low-level,
-# platform-dependent interface and should be studied carefully.
