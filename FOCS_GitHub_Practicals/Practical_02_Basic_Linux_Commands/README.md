@@ -1,0 +1,1 @@
+# Practical 02: Basic Linux Commands\n\nRun the commands in `commands.txt` from this folder. The commands list, create, view, copy, rename and remove files/directories.\n

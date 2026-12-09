@@ -1,0 +1,1 @@
+# Practical 14: Linux System Utilities and Practical Applications\n\nRun the commands in order. The `>` operator overwrites a file; `>>` appends to it. The symbolic link is created as `note_link.txt`.\n

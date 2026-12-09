@@ -1,0 +1,1 @@
+# Practical 03: Directory-Oriented Commands\n\nRun from your home directory (`cd ~`). This avoids permission errors caused by creating folders in protected system locations.\n

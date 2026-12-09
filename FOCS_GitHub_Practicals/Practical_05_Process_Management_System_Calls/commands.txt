@@ -1,0 +1,5 @@
+ps
+ps -ef
+top
+gcc process.c -o process
+./process

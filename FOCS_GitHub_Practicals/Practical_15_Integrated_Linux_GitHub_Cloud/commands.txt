@@ -1,0 +1,9 @@
+mkdir FOCS_Project
+cd FOCS_Project
+pwd
+touch README.txt
+git init
+git add .
+git commit -m "Initial project setup"
+git remote add origin https://github.com/USERNAME/REPOSITORY.git
+git push -u origin main

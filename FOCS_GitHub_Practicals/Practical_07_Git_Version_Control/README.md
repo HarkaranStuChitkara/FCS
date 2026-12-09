@@ -1,0 +1,1 @@
+# Practical 07: Version Control Using Git\n\nConfigure your own Git name and email before committing. Replace the example email with the email configured on your Git account.\n

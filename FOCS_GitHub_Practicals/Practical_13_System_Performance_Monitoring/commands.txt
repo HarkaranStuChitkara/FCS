@@ -1,0 +1,7 @@
+top
+free -h
+vmstat 2 5
+df -h
+du -sh Documents
+lsblk
+iostat

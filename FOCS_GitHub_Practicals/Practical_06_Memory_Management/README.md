@@ -1,0 +1,1 @@
+# Practical 06: Linux Memory Management and Memory Allocation\n\nThe C program demonstrates dynamic allocation with `malloc()`, releases memory with `free()`, and queries the current program break using `sbrk(0)`. It does not change the program break.\n

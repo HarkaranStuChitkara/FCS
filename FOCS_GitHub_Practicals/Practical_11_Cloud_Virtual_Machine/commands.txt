@@ -1,0 +1,5 @@
+whoami
+uname -a
+ip addr
+ping -c 4 example.com
+sudo apt update

@@ -1,0 +1,8 @@
+git --version
+git init
+git remote add origin https://github.com/USERNAME/REPOSITORY.git
+git remote -v
+git add .
+git commit -m "Add project files"
+git push -u origin main
+git pull origin main

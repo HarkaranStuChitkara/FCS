@@ -1,0 +1,1 @@
+# Practical 05: Process Management Using fork(), exec() and wait()\n\nCompile with `gcc process.c -o process` and run `./process`. The child executes `ls -l`; the parent waits for it.\n
