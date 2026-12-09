@@ -1,1 +1,0 @@
-# Practical 08: Linux Command-Line Operations for File Management and Directory Navigation\n\nUse `nano sample.txt` if you want to edit the file interactively. Save in nano with Ctrl+O, Enter, then Ctrl+X.\n

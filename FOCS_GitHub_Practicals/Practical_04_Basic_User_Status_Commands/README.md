@@ -1,1 +1,0 @@
-# Practical 04: Basic and User Status Commands\n\nRun each command in a Linux terminal. `cal` may require installing the `ncal` package on some Ubuntu systems.\n

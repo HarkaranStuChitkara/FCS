@@ -1,5 +1,0 @@
-free -h
-vmstat
-vmstat 2 5
-gcc memory.c -o memory
-./memory

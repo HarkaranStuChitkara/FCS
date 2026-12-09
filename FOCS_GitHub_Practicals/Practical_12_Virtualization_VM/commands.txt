@@ -1,5 +1,0 @@
-lscpu
-free -h
-df -h
-lsblk
-uname -a
